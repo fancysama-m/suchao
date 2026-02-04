@@ -1,8 +1,3 @@
-﻿Evaluation Type,c_v Score,Interpretation
-Overall,0.39994357726863045,需改进 (主题需优化)
-Topic 0,0.3540191984414901,需改进 (主题需优化)
-Topic 1,0.45348284620855495,良好 (主题有意义)
-Topic 2,0.41263933029584676,良好 (主题有意义)
-Topic 3,0.5417942978004711,良好 (主题有意义)
-Topic 4,0.3252920449654053,需改进 (主题需优化)
-Topic 5,0.3124337459000145,需改进 (主题需优化)
+version https://git-lfs.github.com/spec/v1
+oid sha256:ddd0839a66a752df69c404c1b616cadc7d189ac2265126f396b6961fd4607f2b
+size 431
