@@ -1,0 +1,13 @@
+{
+  "original_population_size": 1789642,
+  "sample_size": 100000,
+  "sampling_ratio": 0.05587709720715093,
+  "sampling_method": "time_stratified",
+  "sampling_criteria": "time-based stratification",
+  "random_seed": 42,
+  "statistical_basis": {
+    "confidence_level": 0.95,
+    "margin_of_error": 0.03,
+    "min_statistical_sample": 1067
+  }
+}

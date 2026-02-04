@@ -1,0 +1,38 @@
+MULTIPLE REGRESSION QAP VIA DOUBLE DEKKER SEMI-PARTIALLING
+--------------------------------------------------------------------------------
+
+# of permutations:            2000
+Diagonal valid?               NO
+Random seed:                  529
+Dependent variable:           C:\Users\m1387\Desktop\Ucinet\Œ¢≤©-π≤œ÷æÿ’Û\3
+Expected values:              C:\Users\m1387\Desktop\Ucinet\∂∂“Ù-π≤œ÷æÿ’Û\mrqap-predicted
+Independent variables:        C:\Users\m1387\Desktop\Ucinet\Œ¢≤©-π≤œ÷æÿ’Û\1
+                              C:\Users\m1387\Desktop\Ucinet\Œ¢≤©-π≤œ÷æÿ’Û\2
+
+
+
+Number of permutations performed: 2000
+
+
+MODEL FIT
+
+R-square Adj R-Sqr Probability    # of Obs
+-------- --------- ----------- -----------
+   0.574     0.558       0.004          30
+
+
+REGRESSION COEFFICIENTS
+
+              Un-stdized     Stdized               Proportion  Proportion
+ Independent Coefficient Coefficient Significance    As Large    As Small
+ ----------- ----------- ----------- ------------ ----------- -----------
+   Intercept 2898.202148    0.000000
+           1    0.972347    0.201573        0.350       0.350       0.652
+           2    4.519650    0.558826        0.234       0.234       0.769
+
+
+----------------------------------------
+Running time:  00:00:01
+Output generated:  25 11‘¬ 25 10:32:20
+Copyright (c) 1999-2005 Analytic Technologies
+

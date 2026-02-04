@@ -1,0 +1,70 @@
+QAP CORRELATION
+--------------------------------------------------------------------------------
+
+Data Matrices:                C:\Users\m1387\Desktop\Ucinet\Î¢²©-¹²ÏÖ¾ØÕó\1
+                              C:\Users\m1387\Desktop\Ucinet\Î¢²©-¹²ÏÖ¾ØÕó\2
+                              C:\Users\m1387\Desktop\Ucinet\Î¢²©-¹²ÏÖ¾ØÕó\3
+# of Permutations:            5000
+Random seed:                  19477
+
+
+QAP results for C:\Users\m1387\Desktop\Ucinet\Î¢²©-¹²ÏÖ¾ØÕó\2 * C:\Users\m1387\Desktop\Ucinet\Î¢²©-¹²ÏÖ¾ØÕó\1 (5000 permutations)
+
+                         Obs Value Significa   Average   Std Dev   Minimum   Maximum Prop >= O Prop <= O
+                         --------- --------- --------- --------- --------- --------- --------- ---------
+    Pearson Correlation      0.979     0.002     0.000     0.352    -0.579     0.979     0.002     1.000
+     Euclidean Distance   1916.625     0.002  4031.969   632.151  1916.625  4933.629     1.000     0.002
+           Hubert Gamma 13536523.000     0.0027045053.5002336320.5003202901.00013536523.000     0.002     1.000
+
+NOTE: When you have missing data, the significance of Hubert's Gamma and Euclidean Distance will differ from that
+      of Pearson Correlation. Otherwise, they should be the same (unless the correlation is negative).
+
+QAP results for C:\Users\m1387\Desktop\Ucinet\Î¢²©-¹²ÏÖ¾ØÕó\3 * C:\Users\m1387\Desktop\Ucinet\Î¢²©-¹²ÏÖ¾ØÕó\1 (5000 permutations)
+
+                         Obs Value Significa   Average   Std Dev   Minimum   Maximum Prop >= O Prop <= O
+                         --------- --------- --------- --------- --------- --------- --------- ---------
+    Pearson Correlation      0.749     0.003    -0.002     0.358    -0.582     0.772     0.003     0.998
+     Euclidean Distance  24784.457     0.003 26349.268   731.341 24734.248 27513.436     0.998     0.003
+           Hubert Gamma 120645808.000     0.00380371064.00019183782.00049285912.000121888928.000     0.003     0.998
+
+NOTE: When you have missing data, the significance of Hubert's Gamma and Euclidean Distance will differ from that
+      of Pearson Correlation. Otherwise, they should be the same (unless the correlation is negative).
+
+QAP results for C:\Users\m1387\Desktop\Ucinet\Î¢²©-¹²ÏÖ¾ØÕó\3 * C:\Users\m1387\Desktop\Ucinet\Î¢²©-¹²ÏÖ¾ØÕó\2 (5000 permutations)
+
+                         Obs Value Significa   Average   Std Dev   Minimum   Maximum Prop >= O Prop <= O
+                         --------- --------- --------- --------- --------- --------- --------- ---------
+    Pearson Correlation      0.756     0.003    -0.002     0.357    -0.585     0.773     0.003     0.998
+     Euclidean Distance  26317.545     0.003 27219.828   420.576 26297.734 27900.133     0.998     0.003
+           Hubert Gamma 74453520.000     0.00350212156.00011416581.00031551380.00074974696.000     0.003     0.998
+
+NOTE: When you have missing data, the significance of Hubert's Gamma and Euclidean Distance will differ from that
+      of Pearson Correlation. Otherwise, they should be the same (unless the correlation is negative).
+
+QAP Statistics
+
+
+QAP Correlations
+
+           1     2     3
+       ----- ----- -----
+    1  1.000 0.979 0.749
+    2  0.979 1.000 0.756
+    3  0.749 0.756 1.000
+
+
+QAP P-Values
+
+           1     2     3
+       ----- ----- -----
+    1  0.000 0.002 0.003
+    2  0.002 0.000 0.003
+    3  0.003 0.003 0.000
+
+QAP statistics saved as datafile QAP Correlation Results
+
+----------------------------------------
+Running time:  00:00:01
+Output generated:  25 11ÔÂ 25 09:43:18
+Copyright (c) 1999-2005 Analytic Technologies
+

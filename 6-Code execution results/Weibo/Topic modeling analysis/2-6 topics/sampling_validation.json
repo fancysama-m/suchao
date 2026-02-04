@@ -1,0 +1,16 @@
+{
+  "original_size": 221960,
+  "sampled_size": 50000,
+  "sampling_ratio": 0.22526581366011894,
+  "length_ks_test": {
+    "statistic": 0.003316932780681181,
+    "p_value": 0.7590213399505519,
+    "interpretation": "分布相似"
+  },
+  "word_count_ks_test": {
+    "statistic": 0.001126505676698475,
+    "p_value": 0.9999999994139849,
+    "interpretation": "分布相似"
+  },
+  "top_words_overlap": 0.0
+}

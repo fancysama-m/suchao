@@ -1,0 +1,13 @@
+苏超研究/
+├── data/                    # 数据目录
+│   ├── raw/                # 原始数据（6个Excel文件）
+│   ├── sampled/            # 抽样数据
+│   ├── annotated/          # 标注数据
+│   └── results/            # 分析结果
+├── code/                   # 代码目录
+│   ├── sampling.py         # 抽样代码
+│   ├── annotation_tools.py # 标注工具
+│   └── analysis.py         # 分析代码
+└── results/                # 输出目录
+    ├── visualizations/     # 可视化图表
+    └── reports/            # 研究报告

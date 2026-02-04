@@ -1,0 +1,48 @@
+FREEMAN'S DEGREE CENTRALITY MEASURES:
+--------------------------------------------------------------------------------
+
+Diagonal valid?               NO
+Model:                        SYMMETRIC
+Input dataset:                C:\Users\m1387\Desktop\Ucinet\抖音-点度中心度\抖音-意见领袖
+
+
+                                         1            2            3
+                                    Degree    NrmDegree        Share
+                              ------------ ------------ ------------
+  3   文体旅商融合与消费转化      3402.000       58.204        0.285
+  2 德比对抗与“对抗式团结”      2704.000       46.262        0.227
+  5       全民参与与草根精神      2336.000       39.966        0.196
+  6         文化IP的现代表达      1970.000       33.704        0.165
+  4       城市荣誉与地域认同      1128.000       19.299        0.095
+  1       网络热梗与情绪消费       376.000        6.433        0.032
+
+
+DESCRIPTIVE STATISTICS
+
+                         1            2            3
+                    Degree    NrmDegree        Share
+              ------------ ------------ ------------
+  1     Mean      1986.000       33.978        0.167
+  2  Std Dev       997.631       17.068        0.084
+  3      Sum     11916.000      203.867        1.000
+  4 Variance    995266.688      291.320        0.007
+  5      SSQ  29636776.000     8674.849        0.209
+  6    MCSSQ   5971600.000     1747.921        0.042
+  7 Euc Norm      5443.967       93.139        0.457
+  8  Minimum       376.000        6.433        0.032
+  9  Maximum      3402.000       58.204        0.285
+
+
+Network Centralization = 36.34%
+Heterogeneity = 20.87%.  Normalized = 5.05%
+
+Note: For valued data, the normalized centrality may be larger than 100.
+      Also, the centralization statistic is divided by the maximum value in the input dataset.
+
+Actor-by-centrality matrix saved as dataset FreemanDegree
+
+----------------------------------------
+Running time:  00:00:01
+Output generated:  11 11月 25 09:00:23
+Copyright (c) 1999-2005 Analytic Technologies
+

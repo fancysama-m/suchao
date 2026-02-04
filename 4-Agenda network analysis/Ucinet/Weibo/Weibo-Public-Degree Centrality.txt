@@ -1,0 +1,48 @@
+FREEMAN'S DEGREE CENTRALITY MEASURES:
+--------------------------------------------------------------------------------
+
+Diagonal valid?               NO
+Model:                        SYMMETRIC
+Input dataset:                C:\Users\m1387\Desktop\Ucinet\微博\微博-公众
+
+
+                                   1            2            3
+                              Degree    NrmDegree        Share
+                        ------------ ------------ ------------
+  1 支持文化与城市荣誉     52696.000       72.764        0.284
+  2 城市德比与地域认同     33502.000       46.261        0.180
+  6 城市 IP 与文旅融合     32661.000       45.099        0.176
+  5 商业合作与流量变现     28914.000       39.925        0.156
+  4 情绪价值与玩梗传播     24356.000       33.632        0.131
+  3 全民参与与草根属性     13525.000       18.676        0.073
+
+
+DESCRIPTIVE STATISTICS
+
+                         1            2            3
+                    Degree    NrmDegree        Share
+              ------------ ------------ ------------
+  1     Mean     30942.334       42.726        0.167
+  2  Std Dev     11786.894       16.276        0.063
+  3      Sum    185654.000      256.357        1.000
+  4 Variance 138930864.000      264.900        0.004
+  5      SSQ 6578152960.000    12542.581        0.191
+  6    MCSSQ 833585152.000     1589.399        0.024
+  7 Euc Norm     81105.813      111.994        0.437
+  8  Minimum     13525.000       18.676        0.073
+  9  Maximum     52696.000       72.764        0.284
+
+
+Network Centralization = 45.06%
+Heterogeneity = 19.09%.  Normalized = 2.90%
+
+Note: For valued data, the normalized centrality may be larger than 100.
+      Also, the centralization statistic is divided by the maximum value in the input dataset.
+
+Actor-by-centrality matrix saved as dataset FreemanDegree
+
+----------------------------------------
+Running time:  00:00:01
+Output generated:  11 11月 25 08:54:52
+Copyright (c) 1999-2005 Analytic Technologies
+
